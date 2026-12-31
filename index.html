@@ -315,8 +315,11 @@
   <!-- 3D Background Canvas (Three.js: Stars, Floating 3D Hearts, Fireworks) -->
   <canvas id="bg-canvas"></canvas>
 
-  <!-- Hidden Looping Audio Element -->
-  <audio id="bg-audio" loop preload="auto" src="WhatsApp Video 2026-12-31 at 23.13.28.mp4"></audio>
+  <!-- Hidden Looping Audio Element (Connected to GitHub repo song files) -->
+  <audio id="bg-audio" loop preload="auto" playsinline>
+    <source src="WhatsApp Video 2026-12-31 at 23.37.21.mp4" type="video/mp4" />
+    <source src="WhatsApp Video 2026-12-31 at 23.13.28.mp4" type="video/mp4" />
+  </audio>
 
   <!-- =========================================================
        1. INTERACTIVE BUTTERFLY ENTRY OVERLAY
@@ -382,7 +385,7 @@
         සමනලයා ස්පර්ශ කරන්න ✨
       </p>
       <p class="text-xs text-pink-200/70 mt-4 max-w-xs">
-        Tap to open your New Year 2027 surprise & start the romantic music loop
+        Tap to open your New Year 2027 surprise &amp; start the romantic music loop
       </p>
     </div>
   </div>
@@ -491,8 +494,8 @@
 
     <!-- Info & Equalizer -->
     <div class="flex flex-col pr-1">
-      <span id="track-title" class="text-[11px] font-semibold text-pink-100 max-w-[115px] truncate">
-        Our Song ❤️
+      <span id="track-title" class="text-[11px] font-semibold text-pink-100 max-w-[130px] truncate">
+        Pemanthiye - Our Song ❤️
       </span>
       <div class="flex items-end gap-1 h-5">
         <span class="eq-bar"></span>
@@ -503,7 +506,7 @@
       </div>
     </div>
 
-    <!-- Load Custom Song (MP3/MP4 like video_1.mp4) -->
+    <!-- Load Custom Song (MP3/MP4) -->
     <label for="audio-upload" class="cursor-pointer px-2.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 border border-pink-200/30 text-[10px] sm:text-xs font-medium text-amber-100 transition active:scale-95 whitespace-nowrap" title="Load your MP3/MP4 song">
       🎵 Load Song
       <input id="audio-upload" type="file" accept="audio/*,video/*" class="hidden" />
@@ -675,7 +678,7 @@
     });
 
     /* ============================================================
-       3. ROMANTIC LOOPING MUSIC (Web Audio Melody + MP3/MP4 Upload)
+       3. ROMANTIC LOOPING MUSIC (GitHub MP4 + Fallback Melody)
     ============================================================ */
     const bgAudio = document.getElementById('bg-audio');
     const musicPlayer = document.getElementById('music-player');
